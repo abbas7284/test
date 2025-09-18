@@ -1,0 +1,2 @@
+# Dependencies will be listed here.
+# For now, we might need a GUI library like PyQt5 or Tkinter.
